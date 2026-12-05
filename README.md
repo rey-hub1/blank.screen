@@ -1,7 +1,9 @@
 # blank.screen
 
-Turn any monitor into a colorful ambient light / DJ light source. Pick a
-preset, set the tempo, and let your screen do the lighting.
+Turn a monitor into an ambient or DJ light. Pick a preset, set the tempo,
+and use the whole screen or just its edges.
+
+[Open blank.screen](https://blank-screen.vercel.app/).
 
 ## Features
 
@@ -21,16 +23,22 @@ preset, set the tempo, and let your screen do the lighting.
 
 ## Getting started
 
+Use Node.js 20.19 or 22.12 and later.
+
 ```bash
-npm install
+npm ci
 npm run dev
 ```
 
-Then open the app, pick a preset, hit Fullscreen, and press `H` to hide the
-controls.
+Open [http://localhost:5173](http://localhost:5173), pick a preset, choose
+Fullscreen, and press `H` to hide the controls.
 
 ## Build
 
 ```bash
 npm run build
 ```
+
+## License
+
+[MIT](LICENSE).
